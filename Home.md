@@ -1,6 +1,6 @@
 # KU Polls
 
 ## Documentation
-* [[Vision]]
+* [[Vision and Scope]]
 * [[Requirements]]
 * [[Project Plan]]
