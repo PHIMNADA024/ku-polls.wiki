@@ -1,7 +1,7 @@
 # KU Polls Vision and Scope
 
 Author:  Phimnada Chirachotsuphaphat  
-Revised: 20-8-2024
+Revised: 20 Aug 2024
 
 ## Background
 
