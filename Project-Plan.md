@@ -50,11 +50,10 @@ Each iteration starts on Monday and ends on Sunday.
 ## Technology and Tools
 
 - The application is written in Python using the Django web framework.
-- Bitbucket for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - PyCharm IDE for coding and running tests.
-- Line mobile app for communication with the teammates.
+- Line mobile application for communication with the teammates.
 
 
 ## Timeline
@@ -66,7 +65,6 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Detail page for each poll question displays the question and a list of choices.|
 |           | Visitor can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
 |           | The poll questions, responses, and vote count are saved in a database.|
-|           | A UML class diagram of the domain model is added to project wiki. |
 |     2     | Apply page styling using CSS. |
 |           | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
@@ -87,7 +85,6 @@ Each iteration starts on Monday and ends on Sunday.
 |     1     | Application displays a list of active poll questions and detail pages with the choices available for each question. |
 |           | A visitor can select and submit a choice ("vote") for a poll question. |
 |           | Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts. |
-|           | Domain model established and recorded in wiki as a UML diagram. |
 |     2     | Navigation links allow access to any page without using browser "back" button. |
 |           | A visitor can view poll results without voting. |
 |           | Sensitive configuration parameters and secret can be modified without changing the source code. |
