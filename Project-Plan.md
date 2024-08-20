@@ -54,7 +54,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - PyCharm IDE for coding and running tests.
-- Line mobile app for chatting, ordering coffee and food, playing games.
+- Line mobile app for communication with the teammates.
 
 
 ## Timeline
