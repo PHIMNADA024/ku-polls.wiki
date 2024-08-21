@@ -4,9 +4,9 @@
 The goal for this iteration is to establish the basic functionality of the polling application, enabling users to view and vote on poll questions, with the system correctly tracking and displaying vote totals.
 
 ## Milestone
-1.User can view active polls with multiple choices.
-2.User can vote and see total votes per choice.
-3.Polls visible only on or after their start date.
+1. User can view active polls with multiple choices.
+2. User can vote and see total votes per choice.
+3. Polls visible only on or after their start date.
 
 ## Features
 * Display a list of active poll questions with multiple choices.
