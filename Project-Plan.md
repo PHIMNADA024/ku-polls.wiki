@@ -65,11 +65,10 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Detail page for each poll question displays the question and a list of choices.|
 |           | Visitor can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
 |           | The poll questions, responses, and vote count are saved in a database.|
-|     2     | Apply page styling using CSS. |
-|           | Separate sensitive configuration data from source code.|
-|           | Each poll may have an end date that is the final date for submitting a choice. |
-|           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
-|           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
+|     2     | Add end date to polls for voting restrictions.|
+|           | Improve navigation with links and redirects.|
+|           | Externalize configuration settings using python-decouple. |
+|           | Automate tests with GitHub Actions and add a status badge.|
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
