@@ -84,9 +84,10 @@ Each iteration starts on Monday and ends on Sunday.
 |     1     | Application displays a list of active poll questions and detail pages with the choices available for each question. |
 |           | A visitor can select and submit a choice ("vote") for a poll question. |
 |           | Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts. |
-|     2     | Navigation links allow access to any page without using browser "back" button. |
-|           | A visitor can view poll results without voting. |
-|           | Sensitive configuration parameters and secret can be modified without changing the source code. |
+|     2     | Polls now include an end date feature. |
+|           | Enhanced navigation and updated user interface. |
+|           | Configuration data externalized for better security. |
+|           | Automated testing is set up and functioning. |
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
