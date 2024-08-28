@@ -68,7 +68,6 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Add end date to polls for voting restrictions.|
 |           | Improve navigation with links and redirects.|
 |           | Externalize configuration settings using python-decouple. |
-|           | Automate tests with GitHub Actions and add a status badge.|
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
