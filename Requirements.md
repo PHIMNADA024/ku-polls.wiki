@@ -9,6 +9,9 @@
 6. Admin can manage polls and view aggregated poll results.
 7. Admin can manage users and poll data by importing data from files.
 8. Admin can update user authentication settings, including enabling optional KU login restrictions.
+9. Users redirected to polls index with an error message if voting is not allowed.
+10. Users receive an error message if they attempt to vote on a closed poll.
 ## Non-Functional Requirements
 1. Admin can separate sensitive configuration data from the source code.
 2. Admin can ensure platform compatibility by running tests on different operating systems.
+3. Configuration data externalized using python-decouple.
