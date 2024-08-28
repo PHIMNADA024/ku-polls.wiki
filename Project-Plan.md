@@ -86,7 +86,7 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Polls now include an end date feature. |
 |           | Enhanced navigation and updated user interface. |
 |           | Configuration data externalized for better security. |
-|           | Automated testing is set up and functioning. |
+|           | Testing is set up and functioning. |
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
