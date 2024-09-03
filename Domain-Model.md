@@ -8,10 +8,10 @@
 * **Question:** A poll question with a text description and a publication date.
 * **Choice:**  An option for a poll question, linked to a specific question with a text description and vote count.
 
-## Iteration 2 Domain Model 
+## Iteration 3 Domain Model 
 ![KU_Polls_UML_domain_class_diagram drawio](https://github.com/user-attachments/assets/e51b054a-271f-476c-b59a-85c8f666b230)
 
-### Iteration 2 Domain Model Description
+### Iteration 3 Domain Model Description
 * **Question:** A poll question with a text description and a publication date.
 * **Choice:**  An option for a poll question, linked to a specific question with a text description and vote count.
 * **User:** Represents users who can vote in polls. Includes authentication information.
