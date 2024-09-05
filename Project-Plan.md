@@ -1,7 +1,7 @@
 # KU Polls Project Plan 
 
 Author:  Phimnada Chirachotsuphaphat   
-Revised: 20 Aug 2024
+Revised: 5 Sep 2024
 
 ## Statement of Work
 
@@ -68,9 +68,11 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Add end date to polls for voting restrictions.|
 |           | Improve navigation with links and redirects.|
 |           | Externalize configuration settings using python-decouple. |
-|     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
-|           | An authenticated user can view and change his/her previous "vote". |
-|           | Unauthenticated visitors can view polls and results, but cannot vote. |
+|     3     | Implement authentication for voting. |
+|           | Display previously selected vote when revisiting a poll. |
+|           | Ensure consistency of login/logout links on all pages. |
+|           | Provide visual confirmation after submitting a vote. |
+|           | Update the domain model to include User and Vote relationships. |
 |     4     | Create data fixtures to initialize users and polls data.|
 |           | Ensure application is runnable on different operating systems. |
 |           | Create and test installation instructions. |
@@ -87,8 +89,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Enhanced navigation and updated user interface. |
 |           | Configuration data externalized for better security. |
 |           | Testing is set up and functioning. |
-|     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
-|           | Username-password authentication works. |
-|           | Users are required to authenticate in order to vote. |
+|     3     | User authentication implemented for voting. |
+|           | Domain model updated to reflect the relationship between users and votes. |
 |     4     | Application runs on platforms meeting the software requrements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
