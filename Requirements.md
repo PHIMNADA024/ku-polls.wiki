@@ -11,6 +11,11 @@
 8. Admin can update user authentication settings, including enabling optional KU login restrictions.
 9. Users redirected to polls index with an error message if voting is not allowed.
 10. Users receive an error message if they attempt to vote on a closed poll.
+11. Users must authenticate to submit or change a vote.
+12. Users can change their vote during the polling period, with the previously selected choice displayed.
+13. Login and logout links are consistently displayed on all pages.
+14. Users receive a confirmation message after successfully submitting a vote.
+
 ## Non-Functional Requirements
 1. Admin can separate sensitive configuration data from the source code.
 2. Admin can ensure platform compatibility by running tests on different operating systems.
