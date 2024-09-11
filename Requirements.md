@@ -15,8 +15,10 @@
 12. Users can change their vote during the polling period, with the previously selected choice displayed.
 13. Login and logout links are consistently displayed on all pages.
 14. Users receive a confirmation message after successfully submitting a vote.
+15. All published polls are listed and sorted by date, from newest to oldest.
 
 ## Non-Functional Requirements
 1. Admin can separate sensitive configuration data from the source code.
 2. Admin can ensure platform compatibility by running tests on different operating systems.
 3. Configuration data externalized using python-decouple.
+4. Admin can automate testing using GitHub Actions, ensuring tests are run in a Python 3.11 environment.
